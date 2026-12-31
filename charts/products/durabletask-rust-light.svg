@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="248" viewBox="0 0 520 248" role="img" aria-label="Durable Task SDK for Rust">
+  <rect width="520" height="248" rx="22" fill="#FBF8F2"/>
+  <rect x="1" y="1" width="518" height="246" rx="21" fill="none" stroke="#E2D9C8" stroke-width="2"/>
+  <rect x="28" y="28" width="48" height="48" rx="14" fill="#EFE8DA"/>
+  <g fill="none" stroke="#DE7A4A" stroke-width="2.2"><circle cx="52" cy="52" r="10"/><circle cx="52" cy="52" r="3.5" fill="#DE7A4A"/>
+    <path d="M52 37v5M52 62v5M37 52h5M62 52h5M41.4 41.4l3.5 3.5M59.1 59.1l3.5 3.5M41.4 62.6l3.5-3.5M59.1 44.9l3.5-3.5"/></g>
+  <text x="92" y="50" fill="#1F1B16" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="650">Durable Task SDK for Rust</text>
+  <text x="92" y="70" fill="#7A7266" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="0.6">RUST · APACHE-2.0 · OPEN SOURCE</text>
+  <rect x="300.79999999999995" y="96" width="191.20000000000002" height="26" rx="13" fill="#DDEFE6"/>
+  <circle cx="316.79999999999995" cy="109" r="4" fill="#2F7A5F"/>
+  <text x="328.79999999999995" y="113.5" fill="#2F7A5F" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="0.3">On crates.io · v0.1.2</text>
+  <text x="28" y="152" fill="#4A443B" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">Rust client and worker SDK for Azure</text>
+  <text x="28" y="175" fill="#4A443B" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">Durable Task Scheduler: durable workflows.</text>
+  <text x="28" y="198" fill="#7A7266" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Retries, timers, fan-out, entities, versioning.</text>
+  <text x="28" y="226" fill="#DE7A4A" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">crates.io/crates/durabletask-rust</text>
+</svg>

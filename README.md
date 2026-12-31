@@ -43,6 +43,29 @@
   </tr>
 </table>
 
+## Open source
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./charts/products/agent-framework-rust.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./charts/products/agent-framework-rust-light.svg" />
+        <img src="./charts/products/agent-framework-rust.svg" alt="Agent Framework for Rust — work in progress. Rust port of Microsoft Agent Framework: agents, tools, approvals, sessions and streaming, parity-tested against the Python and .NET test suites." width="420" />
+      </picture>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/ElyzeSolutions/durabletask-rust">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./charts/products/durabletask-rust.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./charts/products/durabletask-rust-light.svg" />
+          <img src="./charts/products/durabletask-rust.svg" alt="Durable Task SDK for Rust — on crates.io, v0.1.2. Rust client and worker SDK for Azure Durable Task Scheduler." width="420" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
+
 ## Also built
 
 <table>
@@ -80,7 +103,7 @@
 ## Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=azure,py,ts,go,kubernetes,terraform" alt="Azure, Python, TypeScript, Go, Kubernetes, Terraform" />
+  <img src="https://skillicons.dev/icons?i=azure,py,ts,go,rust,kubernetes,terraform" alt="Azure, Python, TypeScript, Go, Rust, Kubernetes, Terraform" />
 </p>
 
 <p align="center">
