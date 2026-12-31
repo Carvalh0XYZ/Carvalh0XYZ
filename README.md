@@ -48,11 +48,13 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./charts/products/agent-framework-rust.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./charts/products/agent-framework-rust-light.svg" />
-        <img src="./charts/products/agent-framework-rust.svg" alt="Agent Framework for Rust — work in progress. Rust port of Microsoft Agent Framework: agents, tools, approvals, sessions and streaming, parity-tested against the Python and .NET test suites." width="420" />
-      </picture>
+      <a href="https://github.com/ElyzeSolutions/agent-framework-rust">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./charts/products/agent-framework-rust.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./charts/products/agent-framework-rust-light.svg" />
+          <img src="./charts/products/agent-framework-rust.svg" alt="Agent Framework for Rust — work in progress. Rust port of Microsoft Agent Framework: agents, tools, approvals, sessions and streaming, parity-tested against the Python and .NET test suites." width="420" />
+        </picture>
+      </a>
     </td>
     <td align="center" width="50%">
       <a href="https://github.com/ElyzeSolutions/durabletask-rust">
