@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="248" viewBox="0 0 520 248" role="img" aria-label="usurvey.it, live in production">
+  <rect width="520" height="248" rx="22" fill="#FBF8F2"/>
+  <rect x="1" y="1" width="518" height="246" rx="21" fill="none" stroke="#E2D9C8" stroke-width="2"/>
+  <rect x="28" y="28" width="48" height="48" rx="14" fill="#EFE8DA"/>
+  <g transform="translate(6 6)">
+    <rect x="35" y="31" width="22" height="30" rx="4" fill="none" stroke="#7EB8B0" stroke-width="2.2"/>
+    <path d="M40 40h12M40 46h12M40 52h8" stroke="#7EB8B0" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="55" cy="57" r="7" fill="#EFE8DA" stroke="#7EB8B0" stroke-width="2.2"/>
+    <path d="M52.2 57.1l1.8 1.8 3.8-4" fill="none" stroke="#7EB8B0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="92" y="58" fill="#1A1D21" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="650">usurvey.it</text>
+  <rect x="332" y="34" width="160" height="28" rx="14" fill="#E4F0EA"/>
+  <circle cx="350" cy="48" r="4" fill="#1F6B4A"/>
+  <text x="362" y="53" fill="#1F6B4A" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" letter-spacing="0.4">Live in production</text>
+  <text x="28" y="118" fill="#4F4A42" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16">AI-assisted surveys, hosted in Switzerland.</text>
+  <text x="28" y="146" fill="#4F4A42" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16">Drafts a survey from a description and asks a follow-up.</text>
+  <text x="28" y="174" fill="#6E675C" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">Reads open answers for themes and sentiment in four languages.</text>
+  <text x="28" y="214" fill="#7EB8B0" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">usurvey.it</text>
+</svg>

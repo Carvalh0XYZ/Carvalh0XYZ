@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="168" viewBox="0 0 320 168" role="img" aria-label="floomy.ch">
+  <rect width="320" height="168" rx="20" fill="#FBF8F2"/>
+  <rect x="1" y="1" width="318" height="166" rx="19" fill="none" stroke="#E2D9C8" stroke-width="2"/>
+  <rect x="22" y="22" width="48" height="48" rx="14" fill="#EFE8DA"/>
+  
+    <circle cx="46" cy="46" r="4" fill="#D4A0B0"/>
+    <circle cx="46" cy="35" r="5.5" fill="none" stroke="#D4A0B0" stroke-width="2.1"/>
+    <circle cx="46" cy="57" r="5.5" fill="none" stroke="#D4A0B0" stroke-width="2.1"/>
+    <circle cx="35" cy="46" r="5.5" fill="none" stroke="#D4A0B0" stroke-width="2.1"/>
+    <circle cx="57" cy="46" r="5.5" fill="none" stroke="#D4A0B0" stroke-width="2.1"/>
+  <text x="86" y="52" fill="#1A1D21" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="650">floomy.ch</text>
+  <text x="24" y="108" fill="#4F4A42" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">Handmade flower shop</text>
+  <text x="24" y="132" fill="#6E675C" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Drops, bouquets, and checkout</text>
+</svg>
